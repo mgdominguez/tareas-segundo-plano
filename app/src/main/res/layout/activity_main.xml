@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <Button
+            android:id="@+id/btn_start_service"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Start Service"
+            android:onClick="startServiceExample"/>
+
+        <Button
+            android:id="@+id/btn_stop_service"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Stop Service"
+            android:onClick="stopServiceExample"/>
+
+        <Button
+            android:id="@+id/btn_schedule_job"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Schedule Job"
+            android:onClick="scheduleJobExample"/>
+
+        <Button
+            android:id="@+id/btn_enqueue_work"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Enqueue Work"
+            android:onClick="enqueueWorkExample"/>
+
+        <Button
+            android:id="@+id/btn_handler"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Open Handler Example"
+            android:onClick="openHandlerExample"/>
+
+        <Button
+            android:id="@+id/btn_timer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Open Timer Example"
+            android:onClick="openTimerExample"/>
+
+    </LinearLayout>
+</ScrollView>
